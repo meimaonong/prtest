@@ -4,6 +4,9 @@
     <view class="text-area">
       <text class="title">{{ title }}</text>
     </view>
+    <view class="btn-area">
+      <t-button theme="primary">默认按钮</t-button>
+    </view>
   </view>
 </template>
 
