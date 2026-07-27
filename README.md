@@ -1,6 +1,6 @@
 # uni-app 跨平台 Demo 项目
 
-基于 **uni-app 3.0** + **Vue 3** + **Vite 5** 的跨平台应用 Demo，支持 H5 及各类小程序平台。
+基于 **uni-app 3.0** + **Vue 3** + **Vite 5** + **TDesign 0.10.2** 的跨平台应用 Demo，支持 H5 及各类小程序平台。
 
 ## 技术栈
 
@@ -10,6 +10,7 @@
 | Vue | 3.4+ |
 | Vite | 5.2 |
 | Rollup | 4.14 |
+| TDesign | 0.10.2 |
 
 ## 支持平台
 
